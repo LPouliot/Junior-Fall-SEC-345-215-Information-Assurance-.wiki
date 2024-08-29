@@ -113,18 +113,97 @@ What are the implications of the Information Age for cybersecurity?
 ## Implications
 
 Global political and economic power dynamics
+
 Environmental!
+
 Nation-state political influence and economic power
+
 Ideological
+
 Financial
+
 Intellectual property assets
+
 Cybercrime
+
 Why do you rob banks - because that is where the money is!  - Willie Sutton
+
 Rapidly evolving legal issues
+
 Personal privacy
+
 Lot’s of others!
 
 
 ***
+
+## Data Breaches…
+
+Largest implication for cybersecurity is an increase in data breaches.
+
+Per the Ponemon Institute, A single data breach costs, on average, $4.35 billion.
+
+One record (name, date of birth, social security number, etc.) amounts to $164.
+
+With the the information age companies are storing billions of records, which is why data 
+breaches have such a high price tag.
+
+![image](https://github.com/user-attachments/assets/b1f5af3b-e18f-4ed2-b619-c83e94045bf8)
+
+
+***
+
+
+## Information Assurance - Controls
+
+**Data Protection Controls**
+> Confidentiality: Only those who should have access
+> Integrity: no unauthorized changes
+> Availability: is there when we need it
+
+**Access Controls**
+> Authentication: User is who they claim to be
+> Authorization: User can only access what they are supposed to
+> Non-repudiation: User cannot deny their data access actions
+
+**Restoration/Recovery Controls:** Business Continuity and Disaster Recovery
+
+**Legal Controls:** Data protection laws
+
+**Regulatory Controls:** Industry or government regulations to protect data
+
+***
+
+## Information Assurance - Information Governance
+
+Information Governance
+
+> The specification of **decision rights** and an **accountability framework** to ensure appropriate behavior in the **valuation, creation, storage, use, archiving, and deletion of information**
+>
+> The **processes, roles and policies, standards, and metrics** that ensure the **effective and efficient use of information** in enabling an **organization to achieve its goals.** (Gartner)
+
+***
+
+## Information Assurance - Risk Management
+
+Risk management:
+> Is the process of making decisions that will minimize the adverse effects of risk on an organization. 
+>
+> The adverse effects of risk can be objective like insurance premiums and claims costs,
+>
+> or subjective and difficult to quantify such as damage to reputation or decreased productivity. 
+>
+> Focusing attention on risk and committing the necessary resources to control and mitigate risk, an organization will protect itself from uncertainty, reduce costs, and increase the likelihood of business continuity and success. (ClearRisk)
+
+
+
+
+
+
+
+
+
+
+
 
 

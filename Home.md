@@ -12,5 +12,4 @@ Office Hours: [By appointment.Links to an external site.](https://calendar.app.g
 
 ***
 
-## Weeks[https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/1Weeks]
-
+## [Weeks](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/1Weeks)

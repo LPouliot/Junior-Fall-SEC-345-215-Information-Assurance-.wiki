@@ -41,11 +41,49 @@ If you need to submit an assignment late because of an emergency, speak with me 
 
 Students are expected to attend all class sessions. If you must be absent due to illness, accident or another similar circumstance, you must notify me before the start of the class.
 > Unexcused absence from one week of class will have an impact on your final grade.  
+>
 > Unexcused absence from two weeks of class will result in a full letter grade reduction of your final grade.  
+>
 > Unexcused absence of more than two weeks of classes will result in an automatic 'F' for your final grade.
 
 Students are allowed one “stress” day during the term. 
 > To use a stress day, a student must be in good standing and have not missed two classes, and notify me before class that the stress day will be used. 
+
+***
+
+## Syllabus - Academic Honesty Policy
+
+Full text in the Student Handbook; abridged version in the syllabus:
+
+> The student may not give or get any unauthorized assistance in the preparation of any work.
+> 
+> Any part of a submission that is not the student’s own work must be properly attributed and cited.
+
+ Consequences of not abiding by the Policy may include failure on the assignment or of the course.
+
+***
+
+## Important things to know:
+
+This class is hybrid. However, you are still receiving three credits. You should anticipate a decent amount of reading and assignments outside of the classroom.
+
+We have students both in Dublin and on campus. Because of this there may be some differences in class schedules. I will try to be ahead of these things.
+
+I am working on experiential elements for all of you. Because of that, the weekly topic schedule in the syllabus is a rough outline and not set in stone. It may change depending on the availability of industry professionals or organizations for certain activities. 
+
+
+***
+
+## Information Assurance Definitions
+
+### _“The practice of protecting against and managing risk related to the use, storage and transmission of data and information systems”_
+
+
+
+
+
+
+
 
 
 

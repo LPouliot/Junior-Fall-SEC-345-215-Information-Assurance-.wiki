@@ -21,8 +21,7 @@ The below table shows the penalty for unexcused late assignments:
 
 
 
-<html>
-<body>
+
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-418c3189-7fff-4c0d-7295-3812b4362703">
 1 to 4 days late | 5% penalty to all points earned.
 -- | --
@@ -30,8 +29,7 @@ The below table shows the penalty for unexcused late assignments:
 More than 15 days late | Assignment will only be accepted at the instructor’s discretion. Even if accepted, a 50% point penalty will still be applied.
 
 </b><!--EndFragment-->
-</body>
-</html>
+
 
 
 

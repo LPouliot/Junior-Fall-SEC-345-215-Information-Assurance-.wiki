@@ -6,6 +6,14 @@
 
 [Homework](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/HW-%E2%80%90-01)
 
+References:
+
+> [Data Brokers](https://www.vice.com/en_us/article/ne9b3z/how-to-get-off-data-broker-and-people-search-sites-pipl-spokeo)
+>
+> [Data Breach Clearinghouse](https://www.privacyrights.org/data-breaches)
+>
+> [Equifax Breach](https://republicans-oversight.house.gov/wp-content/uploads/2018/12/Equifax-Report.pdf)
+
 ***
 
 ## Week Two: Economics of Cybersecurity

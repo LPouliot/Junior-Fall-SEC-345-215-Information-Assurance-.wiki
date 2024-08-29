@@ -1,4 +1,4 @@
-## Week One:
+## Week One: Legislation
 
 [Notes:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Notes-01)
 
@@ -8,4 +8,4 @@
 
 ***
 
-
+## Week Two: Economics of Cybersecurity

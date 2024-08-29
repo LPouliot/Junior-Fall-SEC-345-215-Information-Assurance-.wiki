@@ -78,14 +78,53 @@ I am working on experiential elements for all of you. Because of that, the weekl
 
 ### _“The practice of protecting against and managing risk related to the use, storage and transmission of data and information systems”_
 
+NIST:
+> Measures that** protect and defend information** and **information systems** by ensuring their availability, **integrity, authentication, confidentiality, and non-repudiation**. These measures include providing for **restoration** of information systems by incorporating **protection, detection, and reaction** capabilities.
+
+***
+
+## The value of Information...
+
+![image](https://github.com/user-attachments/assets/a3f35df6-e56e-47ba-80d1-3880cf8d4499)
 
 
+***
+
+## The value of information (cont.)
+
+![image](https://github.com/user-attachments/assets/3bff6d86-f851-4243-986b-5038997d6460)
 
 
+***
+
+## We Are in the “Information Age” Now…What Does That Mean?
 
 
+This infographic to the depicts the break down of tangible vs. intangible assets.
+
+A shift from traditional industries to a focus on data and information.
+
+What are the implications of the Information Age for cybersecurity?
+
+![image](https://github.com/user-attachments/assets/cbd303a8-3fc5-4425-b8fe-a3fc20bf0f46)
+
+***
+
+## Implications
+
+Global political and economic power dynamics
+Environmental!
+Nation-state political influence and economic power
+Ideological
+Financial
+Intellectual property assets
+Cybercrime
+Why do you rob banks - because that is where the money is!  - Willie Sutton
+Rapidly evolving legal issues
+Personal privacy
+Lot’s of others!
 
 
-
+***
 
 

@@ -17,3 +17,11 @@ References:
 ***
 
 ## Week Two: Economics of Cybersecurity
+
+[Notes:]()
+
+[Class Acivity]()
+
+[Homework]()
+
+References:

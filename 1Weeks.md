@@ -25,3 +25,7 @@ References:
 [Homework]()
 
 References:
+
+> [ICAC](https://www.icactaskforce.org/)
+>
+> [2030: Privacy is Dead](https://www.youtube.com/watch?v=_kBlH-DQsEg)

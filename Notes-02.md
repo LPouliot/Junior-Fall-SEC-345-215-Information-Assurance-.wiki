@@ -16,4 +16,11 @@ The Council of Economic Advisors Report defines malicious cyber activity as:
 
 > an activity, other than one authorized by or in accordance with U.S. law, that seeks to compromise or impair the confidentiality, integrity, or availability of computers, information or communications systems, networks, physical or virtual infrastructure controlled by computers or information systems, or the information resident thereon.
 
+## What does malicious cyber activity look like?
+
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-4fbab836-7fff-aac5-42cf-eb36f08e90dc">
+Denial of service attacksData breachesIdentity theftRansomware attacks that disrupt business operationsTheft of proprietary dataTheft of intellectual property | Theft of sensitive financial and strategic dataDestruction of data and propertyDisinformation campaignsOnline predators and child sexual exploitation
+-- | --
+
+</b><!--EndFragment-->
 

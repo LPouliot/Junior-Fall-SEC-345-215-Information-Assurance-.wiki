@@ -126,6 +126,7 @@ https://www.ibm.com/security/data-breach?ce=ISM0484&ct=SWG&cm=h&cr=Security&ccy=
 
 ## Data Breach Costs
 
+The annual Cost of a Data Breach Report, conducted by the Ponemon Institute
 
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-f644cb54-7fff-e1dc-dbce-cc3a92afd297">
 $1.42 M | Lost Business
@@ -137,8 +138,127 @@ $0.21 M | Notification Cost
 </b><!--EndFragment-->
 
 
+## Home Depot Data Breach
+
+In September 2014, Home Depot announced that 56 million debit and credit card numbers from its customers were breached 
+
+The New York Times reported that European hackers were selling the stolen credit card information for up to $50 per account
+
+Home Depot had a $100 million insurance policy to protect against breach expenses
+
+Sales and profits increased for Home Depot in 2014 in spite of the data breach.
+
+In 2016 Home Depot reached a settlement of $19.5 million to cover cardholder identity protection services and to reimburse customers with out-of-pocket expenses. 
 
 
+## Cyber insurance coverage
 
+Generally covers your business' liability for a data breach involving sensitive customer information, such as Social Security numbers, credit card numbers, account numbers, driver's license numbers and health records.
+
+These policies generally do not cover the potential future lost profits or the loss of value due to theft of your Intellectual Property.
+
+
+## 2014 Target Data Breach & Insurance
+
+$252 million in expenses due to investigating the breach, repairing its network, and settling customers’ lawsuits
+
+After insurance reimbursements and tax reductions (losses from fraud), Target’s damages were $105 million, which represents less than 0.1 percent of the company’s annual revenue
+
+
+## Question: Economic Impact
+
+Hackers disrupt the DNS system causing a global shutdown of the Internet for one hour. 
+
+What would be the economic impact in dollars of a worldwide one hour shutdown?
+
+
+## Net Blocks Cost of Shutdown Tool
+
+Visit the Net Blocks website: https://netblocks.org/cost/
+
+Try various settings with this tool for a minute. What are your thoughts?
+
+
+## Follow-up: Covid-19
+
+How do you think COVID-19 has affected cybersecurity?
+
+
+## Global pandemic impact
+
+* Increased number of cyberattacks
+
+* Personnel unable to perform their duties
+
+* Change in attack surface due to remote working, distance learning
+
+* Supply chain interruptions 
+
+* Confidentiality concerns in working from home or working on personal devices
+
+* COVID-19 themed phishing attacks targeting personal protective gear, fake vaccinations, health authority impersonations
+
+* COVID-19 disinformation campaigns which impact public health
+
+
+## Are there Cybersecurity lessons in a global pandemic?
+
+**Protection = Prevention + Detection + Response**
+
+
+## Parallels between cybersecurity threats and a global pandemic
+
+Global nature of cybersecurity threats and a pandemic. Nations must look inward and also work together to stop the spread.
+
+Incident management is a challenge, and it requires a collaborative “we are in this together” spirit.
+
+Coordinating response and recovery is challenging in a global pandemic, and in a global cybersecurity attack. It requires public-private partnerships. It requires resiliency.
+
+Prevention is cheaper, and it is more effective than a strategy solely based on detection and response.
+
+
+## Recommendations from the Solarium Report
+
+Strategic leadership and coordination
+
+Planning for continuity of the economy
+
+Preparedness
+* Availability of critical resources
+* Capable workforce
+
+Prevention and mitigation
+* National risk management
+* Accurate Data
+
+Response and recovery capacity
+
+Capacity to counter disinformation
+
+## Why not invest more?
+
+Businesses lack incentive to invest in cybersecurity
+
+In a data breach involving personally identifiable information, it is the consumer who bears much of the cost. 
+
+Consumers may have to deal with identity theft, temporary account cancellations, and fraudulent credit card activity.
+
+The burden is on the consumer to change passwords, get new accounts, apply for free credit monitoring, freeze credit reports, and deal with the anxiety of possible fraud.
+
+Data breach insurance can recover some of the costs to a business
+
+Businesses can get tax relief from losses due to fraud
+
+## Is Cybersecurity a social responsibility?
+
+**Social responsibility is an ethical framework and suggests that an individual, has an obligation to act for the benefit of society at large.**
+
+## Stakeholders: Business Activity
+
+Activity in Canvas - research and answer the questions on the following breaches:
+* Cyber Espionage
+* United Health Data Breach
+* MoveIT
+* Mirai Botnet
 
 

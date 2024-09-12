@@ -33,7 +33,7 @@ References:
 
 [Notes:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Notes-3)
 
-[Class Acivity]()
+[Class Acivity](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/CA-%E2%80%90-03)
 
 
 References:

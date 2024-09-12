@@ -37,3 +37,7 @@ References:
 
 
 References:
+
+> [Artificial_Intelligence_Evolution_and_Revolution_----_(Chapter_3_Bias_and_Explainability).pdf](https://champlain.instructure.com/courses/2276624/modules/items/108377075)
+>
+> [The_AI_Delusion_----_(CHAPTER_6._If_you_torture_the_datalong_enough).pdf](https://champlain.instructure.com/courses/2276624/modules/items/108377073)

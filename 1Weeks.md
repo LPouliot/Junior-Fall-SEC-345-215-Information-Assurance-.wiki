@@ -4,7 +4,6 @@
 
 [Class Acivity](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/CA-%E2%80%90-01)
 
-[Homework](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/HW-%E2%80%90-01)
 
 References:
 
@@ -22,10 +21,19 @@ References:
 
 [Class Acivity](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/CA-%E2%80%90-02)
 
-[Homework]()
-
 References:
 
 > [ICAC](https://www.icactaskforce.org/)
 >
 > [2030: Privacy is Dead](https://www.youtube.com/watch?v=_kBlH-DQsEg)
+
+***
+
+## Week Three:  Bias
+
+[Notes:]()
+
+[Class Acivity]()
+
+
+References:

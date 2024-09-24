@@ -177,26 +177,54 @@ here are two primary risk assessment types: **qualitative and quantitative.**
 
 ## Qualitative Risk Assessment Techniques
 
-Brainstorming— Collecting spontaneous ideas from a group or individual 
+Brainstorming— 
+> Collecting spontaneous ideas from a group or individual 
 
-Delphi technique— A means by which a group reaches anonymous consensus through the use of blind votes 
+Delphi technique— 
+> A means by which a group reaches anonymous consensus through the use of blind votes 
 
-Storyboarding— Drawing pictures to represent concepts and timelines 
+Storyboarding— 
+> Drawing pictures to represent concepts and timelines 
 
-Focus groups— Using study, research, or discussion groups centered around a single topic
+Focus groups— 
+> Using study, research, or discussion groups centered around a single topic
 
-Surveys— A broad-range data-gathering technique that seeks to pull relevant information from any source 
+Surveys— 
+> A broad-range data-gathering technique that seeks to pull relevant information from any source 
 
-Questionnaires— Asking a series of questions 
+Questionnaires— 
+> Asking a series of questions 
 
-One-on-one meeting— A meeting between peers to discuss a topic
+One-on-one meeting— 
+> A meeting between peers to discuss a topic
 
-Interview— A face-to-face interaction with subject matter experts or those with direct experience of an event or situation
+Interview— 
+> A face-to-face interaction with subject matter experts or those with direct experience of an event or situation
 
-Checklists— An inventory list that must be assessed against a process, task, or storage
+Checklists— 
+> An inventory list that must be assessed against a process, task, or storage
 
+## Qualitative Risk Assessment - Risk Matrix
 
+A risk matrix or risk heat map is a form of risk assessment that is performed on a basic graph or chart.
 
+![image](https://github.com/user-attachments/assets/fe1e6241-14ed-4232-bfc2-f8daea037dfe)
+
+## Quantitative Risk Assessment Steps
+
+1. Inventory assets and assign an asset value (AV). 
+
+1. Research each asset and produce a list of all possible threats to each individual asset. For each listed threat, calculate the EF and SLE.
+1. Exposure Factor: What percentage of asset will be lost
+1. Single Loss Expectancy: How much $ for a single loss
+
+1. Perform a threat analysis to calculate the likelihood of each threat being realized within a single year— Annualized rate of occurrence (ARO).
+
+1. Derive the overall loss potential per threat by calculating Annualized loss expectancy (ALE).
+
+1. Research countermeasures for each threat, and then calculate the changes to ARO and ALE based on an applied countermeasure. 
+
+1. Perform a cost-benefit analysis of each countermeasure for each threat for each asset. Select the most appropriate response to each threat.
 
 
 

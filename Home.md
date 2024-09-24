@@ -4,7 +4,7 @@ Instructors:  LaKysha Patnode
 
 Email:  lpatnode@champlain.edu
 
-Class: Thursday 10:00 - 11:15
+Class: Thursday 3:00 pm - 4:15 pm
 
 Class Location: [VirtualLinks to an external site.](https://app.inspace.chat/space/8831C73533558197739D5D4482E9A54B6D0A53CD)
 

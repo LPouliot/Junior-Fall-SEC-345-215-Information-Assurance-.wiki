@@ -58,4 +58,86 @@ The Risk Management Framework (RMF) is a United States federal government standa
  
 4. **Implement** the security controls identified in step 3
 
+5. **Assess:** a third party assesses the controls and verifies that the controls are properly applied to the system.
+
+6. **Authorize:** the information system is granted or denied an Authorization to Operate (ATO)
+
+7. **Monitor** the security controls in the information system continuously
+
+## Risk Management Hierarchy
+
+**Risk assessments** support risk response decisions at the **different tiers of the risk management hierarchy.**
+
+**Tier 1 Organization:**
+* Organization-wide information security programs, policies, procedures
+* Organization risk responses/appetite (i.e., risk acceptance, avoidance, mitigation, sharing, or transfer)
+* Organization investment in Risk Mitigation
+
+**Tier 2 Business Process:**
+* Enterprise security architecture
+* Selection of common security controls
+
+**Tier 3 Information Systems:**
+* Design, implementation, and operational decisions
+
+![image](https://github.com/user-attachments/assets/fb21ca6b-220c-4d2c-9fd2-e517dae3340b)
+
+***
+
+# Intro to Risk Assessment
+
+## Risk Assessment
+
+* A key step in the RM process!
+
+* **NIST-800-30 Guide for Conducting Risk Assessments**
+
+* NIST has another 800-series guideline to help organizations with security  control assessments
+
+## Purpose of Risk Assessment
+
+The purpose of risk assessments is to inform decision makers by identifying: 
+
+* **Relevant threats** to organizations or threats directed through organizations against other organizations; 
+
+* **Vulnerabilities** both internal and external to organizations;
+
+* **Impact** (i.e., harm) to organizations that may occur given the potential for threats exploiting vulnerabilities; 
+
+* And **likelihood** that harm will occur. The end result is a determination of risk (i.e., typically a function of the degree of harm and likelihood of harm occurring).
+
+## Risk Assessment Process
+
+![image](https://github.com/user-attachments/assets/2b7ef0e0-fd26-42a3-814a-fbee31c2f7c2)
+
+## Risk Analysis - Inherent Risk
+
+**Inherent risk:**
+The level of natural or default risk that exists in an environment, or system prior to any risk management efforts being performed. 
+
+* Inherent risk can exist due to the supply chain, developer operations, design and architecture or a system, or the knowledge and skill base of an organization. 
+
+* Inherent risk is also known as initial risk or starting risk .
+
+![image](https://github.com/user-attachments/assets/265468da-ab00-4978-93e9-ef91cde6aff9)
+
+**Residual Risk:**
+The risk that remains once countermeasures are implemented
+
+* Residual risk consists of any threats to specific assets against which upper management chooses not to implement a safeguard. 
+
+* In other words, residual risk is the risk that management has chosen to accept rather than mitigate.
+
+![image](https://github.com/user-attachments/assets/05dfb431-e8ed-46a4-b58f-3794a9b1bd09)
+
+**Total risk** is the amount of risk an organization would face if **no safeguards were implemented.** 
+
+A conception of total risk is:
+**threats + vulnerabilities + asset value = total risk .**
+ 
+The difference between total risk and residual risk is known as the:
+* **Controls gap:** the amount of risk that is reduced by implementing safeguards. 
+
+A formula for residual risk is **total risk – controls gap = residual risk.**
+
 

@@ -140,4 +140,64 @@ The difference between total risk and residual risk is known as the:
 
 A formula for residual risk is **total risk – controls gap = residual risk.**
 
+**Control Risk**
+Risk that is introduced with the introduction of the countermeasure to an environment. 
+
+* Most controls are  some sort of technology. 
+
+* No technology is perfect, and no security is perfect, so some vulnerability exists in regard to the control itself. 
+
+* While a control may reduce the risk of a threat to an asset, it may also introduce a new risk of a threat that can compromise the control itself.
+
+## What is the Likelihood? What Would be the Harm or Damage?
+
+Your own risk management and analysis:
+* What is the likelihood of each threat listed below? 
+* What safeguards can you take? 
+
+* * Identity theft
+* * Phishing email
+* * Ransomware
+* * Losing your phone
+* * Denial of Service attack
+* * Virus
+* * Malware
+
+*** 
+
+# Risk Assessment Types
+
+## Risk Assessment Types
+
+here are two primary risk assessment types: **qualitative and quantitative.**
+
+* **Qualitative risk analysis:** is situation and scenario-based than it is calculator based. Rather than assign exact dollar figures to possible losses, threats are ranked on a scale to evaluate their risks, costs, and effects.
+
+* **Quantitative risk analysis:** assigns real dollar figures to the loss of an asset. The quantitative method results in concrete probability percentages
+
+## Qualitative Risk Assessment Techniques
+
+Brainstorming— Collecting spontaneous ideas from a group or individual 
+
+Delphi technique— A means by which a group reaches anonymous consensus through the use of blind votes 
+
+Storyboarding— Drawing pictures to represent concepts and timelines 
+
+Focus groups— Using study, research, or discussion groups centered around a single topic
+
+Surveys— A broad-range data-gathering technique that seeks to pull relevant information from any source 
+
+Questionnaires— Asking a series of questions 
+
+One-on-one meeting— A meeting between peers to discuss a topic
+
+Interview— A face-to-face interaction with subject matter experts or those with direct experience of an event or situation
+
+Checklists— An inventory list that must be assessed against a process, task, or storage
+
+
+
+
+
+
 

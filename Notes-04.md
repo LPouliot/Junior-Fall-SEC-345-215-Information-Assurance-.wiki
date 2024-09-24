@@ -212,19 +212,277 @@ A risk matrix or risk heat map is a form of risk assessment that is performed on
 
 ## Quantitative Risk Assessment Steps
 
-1. Inventory assets and assign an asset value (AV). 
+1. **Inventory** assets and assign an **asset value** (AV). 
 
-1. Research each asset and produce a list of all possible threats to each individual asset. For each listed threat, calculate the EF and SLE.
-1. Exposure Factor: What percentage of asset will be lost
-1. Single Loss Expectancy: How much $ for a single loss
+1. Research each asset and produce a **list of all possible threats** to each individual asset. For each listed threat, **calculate the EF and SLE.**
+* * _Exposure Factor_: What percentage of asset will be lost
+* * _Single Loss Expectancy_: How much $ for a single loss
 
-1. Perform a threat analysis to calculate the likelihood of each threat being realized within a single year— Annualized rate of occurrence (ARO).
+1. Perform a threat analysis to calculate the likelihood of each threat being realized within a single year— **Annualized rate of occurrence** (ARO).
 
-1. Derive the overall loss potential per threat by calculating Annualized loss expectancy (ALE).
+1. Derive the overall loss potential per threat by calculating **Annualized loss expectancy** (ALE).
 
-1. Research countermeasures for each threat, and then calculate the changes to ARO and ALE based on an applied countermeasure. 
+1. **Research countermeasures** for each threat, and then **calculate the changes to ARO and ALE** based on an applied countermeasure. 
 
-1. Perform a cost-benefit analysis of each countermeasure for each threat for each asset. Select the most appropriate response to each threat.
+1. Perform a **cost-benefit analysis** of each countermeasure for each threat for each asset. Select the **most appropriate response** to each threat.
+
+## How much should you pay for phone protection?
+
+**Specific Risk:**  Dropping phone/breaking screen
+
+**Cost of phone (aka Asset Value - AV)**: $390
+
+**How much of phone is damaged (%) (EF)**: 24%
+
+**Cost to repair/replace (SLE = EF x AV)**: $93.6
+
+**Likelihood of occurrence in a year (ARO)**: 13%
+
+**Expected loss in a given year (ALE = SLE x ARO)**: $12.17
+
+* So spending up to the ALE a year would be a cost-effective countermeasure
+
+* Are there other factors that you would consider beyond repair costs?
+
+## Quantitative Risk Assessment
+
+You may see formal cybersecurity Quantitative Risk Assessment in some large organizations - but:
+
+* Typically see informal cost-benefit that uses this type of analysis
+* Why?
+* * “Likelihood” is really hard to quantify in cyber!
+* * Calculating loss is hard too as there are so many intangibles
+
+![image](https://github.com/user-attachments/assets/2e7d7c6c-5132-4268-9b43-c1776f7df2e5)
+
+*** 
+
+# Risk Treatment
+
+## Risk Register
+
+**Risk Register:**
+A document that inventories all of the identified risks to an organization or system 
+Used to record and track the following: 
+
+* Identify risks. 
+
+* Evaluate the severity and prioritize those risks. 
+
+* Prescribe responses to reduce or eliminate the risks. 
+
+* Track the progress of risk mitigation.
+
+![image](https://github.com/user-attachments/assets/3d5262fe-f940-4230-b426-34a335c69852)
+
+## Risk Treatment Strategies
+
+A major part of Risk Management is determining what to do about risks!
+Strategies include:
+* Acceptance or tolerance 
+
+* Avoidance 
+
+* Assignment or transference 
+
+* Reduction or mitigation 
+
+* Rejecting or ignore
+
+![image](https://github.com/user-attachments/assets/09afc11c-d254-40f3-b6d2-d8e9afdd2958)
+
+## Risk Acceptance
+
+**Acceptance** of risk or **tolerating** risk:
+* The decision made by management of the cost-benefit analysis of possible safeguards 
+
+* And the determination that the **cost of the countermeasure** greatly **outweighs the possible cost of loss due to a risk**. 
+
+* It means management has agreed to accept the consequences and the loss if the risk is realized.
+
+The decision is based on the organization’s **Risk Appetite**
+
+![image](https://github.com/user-attachments/assets/8634b4c2-d336-40fd-9bee-c6055e055cbc)
+
+## Examples of Risk Acceptance
+
+**Scenario:**
+* The security team has brought 10 newly identified risks to management.
+* One of the identified risks brought is phishing of employees. This is a medium risk.
+* The countermeasures brought forward are as follows include a new anti-spam tool (2,000 per year) or phishing training for all employees (,000 per year)
+
+**Considerations:**
+* The organization already has an Endpoint Detection and Response (EDR) tool.
+* They utilize native anti spam features in Microsoft Outlook already.
+* They conduct phishing tests annually with less than 5% compromise rate and 89% reporting. The employees failing have no access to sensitive data or systems. The 5% who are compromised are required to meet with the security team to review tips for identifying a phishing email.
+
+**Decision:**
+Management and the security team agree that the risk should be lower due to all of the countermeasures and already in place. Because this is now a low risk and the cost of the countermeasures are out of budget, management decides to accept the risk. 
+
+## Risk Avoidance
+
+Process of selecting **alternate options or activities** that have less associated risk than the default, common, expedient, or cheap option.
+
+Risk **deterrence** is a variation of avoidance. 
+* The process of implementing deterrents to would-be violators of security and policy to encourage them to not attempt a violating activity. 
+
+* Some examples include implementation of auditing, security cameras, security guards,
+
+## Example of Risk Avoidance
+
+**Scenario:**
+* The security team has brought 10 newly identified risks to management.
+* One of the risks identified is the lack of a backup data center. It is a medium risk.
+* The security team has determined that the cost of a backup data center will be 00 million.
+
+**Considerations:**
+* The systems and data are not sensitive and will not cause a significant loss if down time occurs.
+* The organization is in the process of moving all servers out of the current data center into the cloud, which is already taking a significant amount of money and resources. 
+
+**Decision:**
+The organization decides to not do anything and revert to the old paper process if there is significant downtime or complete loss of these systems and data due to the lack of a backup data center. 
+
+## Risk Transference
+
+**Assigning** risk, or **transference** of risk is:
+
+* Placing the cost of loss that a risk represents onto another entity or organization. 
+
+* Purchasing **insurance** and **outsourcing** are common forms of assigning or transferring risk.
+
+## Example of Risk Transference
+
+**Scenario:**
+* The security team has brought 10 newly identified risks to management.
+* One of the risks identified is processing payment cards on a network out of compliance with PCI. 
+* The security team says that the cost of PCI compliance will be 0,000 per year.
+
+**Considerations:**
+* Processing credit cards is only crucial for two of ten teams of the organization.
+* Outsourcing to a vendor would cost .70 per invoice. Between the two teams there are a total of 2,000 invoices per year. THis makes the cost of outsourcing ,400 per year.
+
+**Decision:**
+The management team and the security team agree that outsourcing seems like the better option, therefore transferring the risk of PCI compliance to the third-party vendor.
+
+## Risk Mitigation
+
+**Reducing** risk, or risk **mitigation** is:
+* The implementation of safeguards, **controls**, and countermeasures to reduce and/or eliminate vulnerabilities or block threats. 
+
+* Picking the most **cost-effective** or **beneficial** countermeasure is part of efficient risk management.
+
+## Example of Risk Mitigation
+
+**Scenario:**
+The security team has brought 10 newly identified risks to management.
+One of the risks identified is that the organization does not conduct vulnerability scans on the network devices.
+The security team says that setting up automated vulnerability scans of network devices will require one security analyst for two weeks.  
+This makes the cost $4,000($50 an hour x 80 hours).
+
+**Considerations:**
+The cost of a data breach is $9.48 million dollars in the U.S.
+Recently published research shows that unpatched vulnerabilities are directly responsible for up to 60 percent of all data breaches.
+
+**Decision:**
+The management team and security team come to the conclusion that the risk far outweighs the cost of the countermeasure and choose to begin the project ASAP.
+
+## Ignoring Risk
+
+A possible (but unacceptable) response to risk is to reject risk or ignore risk . 
+
+* Denying that a risk exists or hoping that it will never be realized is not a valid, prudent, due-care response to risk.
+
+* Risk analysis should be conducted - and lead to a decision on one of the other strategies should be made.
+
+![image](https://github.com/user-attachments/assets/1adf4186-96d4-4b50-9d3c-83a2d4edd75d)
+
+
+## Risk Treatment Considerations
+
+The cost of the countermeasure should be less than the asset value.
+
+The cost of the countermeasure should be less than the benefit it provides. 
+
+The result of the applied countermeasure should make the cost of an attack greater for the perpetrator than the derived benefit from an attack. 
+
+The countermeasure should provide a solution to a real and identified problem.
+
+The benefit of the countermeasure should be testable and verifiable.  
+
+The countermeasure should be tamper-proof. 
+
+The countermeasure should provide consistent and uniform protection across all users, systems, protocols, and so on. 
+
+The countermeasure should have few or no dependencies to reduce cascade failures. 
+
+The countermeasure should require minimal human intervention after initial deployment and configuration. 
+
+The countermeasure should have overrides accessible to privileged operators only. 
+
+The countermeasure should provide fail-safe and/or fail-secure options.
+
+***
+
+# Continuous Monitoring
+
+## What is Continuous Monitoring?
+
+NIST SP 800-137 defines continuous monitoring as **ongoing awareness** of information security, vulnerabilities, and threats to f**acilitate risk-based decision making**. Continuous monitoring:
+
+* Involves **ongoing assessment** and analysis of the effectiveness of **all security controls**.
+
+* Provides **ongoing reporting** on the **security posture** of information systems.
+
+* Supports **risk management decisions** to help maintain organizational risk tolerance at acceptable levels.
+
+![image](https://github.com/user-attachments/assets/a2abbb6b-8c6c-4e07-9447-d1e44745135f)
+
+## Why is it important?
+
+Vulnerabilities can emerge anytime, consistent monitoring of the entire network enables organizations to detect them promptly.
+
+The quicker an organization is aware of a risk, the more promptly they can respond, hopefully avoiding realization of the risk. 
+
+It also gives security team members the capability to stay ahead of cyber criminals.
+
+## Continuous Monitoring Assessments
+
+Risk and security assessments don’t just happen once- it’s meant to be an ongoing process. 
+
+* Assessments must be prioritized based on the identified risk level of the system, process, or security control. 
+
+* Assessments should be automated wherever possible for high risk systems, processes, or security controls due to the higher frequency of assessments.
+
+* Assessments have to be supported by all stakeholders for success and expediency.
+
+* Assessments should inform the risk profile of the item being as the overall risk level may increase or decrease based on the changes identified.
+
+## Continuous Monitoring Reporting
+
+Management should receive all reports produced as a report of continuous monitoring in some form or another. This may include things like:
+
+* Vulnerability scan reports
+
+* Reports and metrics from various sources such anti-virus, SIEM, and GRC tools 
+
+* Incident reports
+
+* Risk register
+
+* Etc.
+
+* * **In my experience, these items are usually put into a presentation that is given to management quarterly**
+
+## Authorization
+
+Once an assessment occurs, it is critical that management (or risk board) authorize the the system or process is still allowed to operate.
+
+This is important because if the risk increases it may be too high. If it is too high they may choose to mitigate previously accepted risks.
+
+Formal written authorization is usually best, and should include the system or process owner.
+
+
+
 
 
 

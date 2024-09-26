@@ -53,7 +53,7 @@ Class Activity: None this week
 
 ## Week Five: Risk Management & Decision Making
 
-[Class Acivity]()
+[Class Acivity](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/CA-%E2%80%90-04)
 
 References: 
 > [Model 5 Notes](https://docs.google.com/presentation/d/1lGbP54Rx2hZLCJkGfx3y_ezKFPtu008J/edit#slide=id.p1)

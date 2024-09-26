@@ -53,11 +53,10 @@ Class Activity: None this week
 
 ## Week Five: Risk Management & Decision Making
 
-[Notes:]()
-
 [Class Acivity]()
 
-References: Just the notes for model five
+References: 
+> [Model 5 Notes](https://docs.google.com/presentation/d/1lGbP54Rx2hZLCJkGfx3y_ezKFPtu008J/edit#slide=id.p1)
  
 
 

@@ -48,7 +48,11 @@ References:
 
 [Notes:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Notes-04)
 
-[Class Acivity]
+[Class Acivity] None this week
 
 
-References:
+## Week Five: Risk Management & Decision Making
+
+[Notes:]()
+
+[Class Acivity]()

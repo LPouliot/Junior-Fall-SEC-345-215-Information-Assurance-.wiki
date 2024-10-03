@@ -62,7 +62,7 @@ References:
 
 ## Week Six: 
 
-[Notes:]()
+[Notes:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Notes-06)
 
 [Class Acivity]()
 

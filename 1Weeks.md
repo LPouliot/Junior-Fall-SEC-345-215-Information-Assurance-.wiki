@@ -60,7 +60,15 @@ References:
  
 *** 
 
+## Week Six: 
 
+[Notes:]()
+
+[Class Acivity]()
+
+References: 
+
+> 
 
 
 

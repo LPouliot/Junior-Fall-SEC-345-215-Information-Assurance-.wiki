@@ -60,7 +60,7 @@ References:
  
 *** 
 
-## Week Six: 
+## Week Six: Control Frameworks
 
 [Notes:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Notes-06)
 
@@ -68,7 +68,7 @@ References:
 
 References: 
 
-> 
+> [Controls! NIST 800-171](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171r3.pdf) 
 
 
 

@@ -70,5 +70,12 @@ References:
 
 > [Controls! NIST 800-171](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-171r3.pdf) 
 
+*** 
 
+## Week Seven: 
 
+[Notes:]()
+
+[Class Acivity]()
+
+References: 

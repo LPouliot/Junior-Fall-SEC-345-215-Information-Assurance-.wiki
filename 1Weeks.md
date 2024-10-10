@@ -76,7 +76,7 @@ References:
 
 [Notes:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Notes-%E2%80%90-07)
 
-[Class Acivity](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/CA-%E2%80%90-07)
+Class Activity: None this week
 
 References: 
 

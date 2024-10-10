@@ -72,7 +72,7 @@ References:
 
 *** 
 
-## Week Seven: 
+## Week Seven: Strategy for Cybersecurity Assessments
 
 [Notes:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Notes-%E2%80%90-07)
 

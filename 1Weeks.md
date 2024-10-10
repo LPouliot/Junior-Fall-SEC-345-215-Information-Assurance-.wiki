@@ -1,6 +1,6 @@
 ## Week One: Legislation
 
-[Notes:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Notes-01)
+[Notes:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Notes-%E2%80%90-01)
 
 [Class Acivity](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/CA-%E2%80%90-01)
 
@@ -17,7 +17,7 @@ References:
 
 ## Week Two: Economics of Cybersecurity
 
-[Notes:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Notes-02)
+[Notes:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Notes-%E2%80%90-02)
 
 [Class Acivity](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/CA-%E2%80%90-02)
 
@@ -31,7 +31,7 @@ References:
 
 ## Week Three:  Bias
 
-[Notes:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Notes-03)
+[Notes:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Notes-%E2%80%90-03)
 
 [Class Acivity](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/CA-%E2%80%90-03)
 
@@ -46,7 +46,7 @@ References:
 
 ## Week Four: Risk Management
 
-[Notes:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Notes-04)
+[Notes:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Notes-%E2%80%90-04)
 
 Class Activity: None this week
 
@@ -62,7 +62,7 @@ References:
 
 ## Week Six: Control Frameworks
 
-[Notes:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Notes-06)
+[Notes:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Notes-%E2%80%90--06)
 
 [Class Acivity](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/CA-%E2%80%90-06)
 
@@ -74,8 +74,13 @@ References:
 
 ## Week Seven: 
 
-[Notes:]()
+[Notes:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Notes-%E2%80%90-07)
 
-[Class Acivity]()
+[Class Acivity](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/CA-%E2%80%90-07)
 
 References: 
+
+
+***
+
+## Week Eight: 

@@ -57,7 +57,7 @@ You will present as a group during class on Thursday 10/31/24 in the following o
 
 ## [Group 6: Presentation Plan](https://docs.google.com/document/d/1wKHmpP0lp3Cbk0DXRvZds6f64QqW_uyDBGLvr8dUHdo/edit)
 
-
+## [Group 6: PCI DSS Presentation Slides](https://docs.google.com/presentation/d/16bXJDJlA1t92-V5JUeLkHvCAP7owP2FGMwq8IdN9aD0/edit#slide=id.p)
 
 
 

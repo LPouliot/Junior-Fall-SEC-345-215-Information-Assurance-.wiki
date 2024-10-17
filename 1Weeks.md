@@ -87,6 +87,4 @@ References:
 
 [Project:]()
 
-[Class Activity:]()
-
 ***

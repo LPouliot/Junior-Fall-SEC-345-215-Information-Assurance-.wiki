@@ -53,7 +53,9 @@ You will present as a group during class on Thursday 10/31/24 in the following o
 * NYDFS
 * _**PCI DSS**_
 
+***
 
+## [Group 6: Presentation Plan](https://docs.google.com/document/d/1wKHmpP0lp3Cbk0DXRvZds6f64QqW_uyDBGLvr8dUHdo/edit)
 
 
 

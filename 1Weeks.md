@@ -85,6 +85,6 @@ References:
 
 ## Week Eight: Regulatory Controls
 
-[Project:]()
+[Project:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Presentation-Project)
 
 ***

@@ -51,7 +51,7 @@ You will present as a group during class on Thursday 10/31/24 in the following o
 * GLBA & SOX
 * HIPAA
 * NYDFS
-* PCI DSS
+* _**PCI DSS**_
 
 
 

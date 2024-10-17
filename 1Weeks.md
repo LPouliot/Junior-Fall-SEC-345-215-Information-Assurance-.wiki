@@ -83,4 +83,10 @@ References:
 
 ***
 
-## Week Eight: 
+## Week Eight: Regulatory Controls
+
+[Project:]()
+
+[Class Activity:]()
+
+***

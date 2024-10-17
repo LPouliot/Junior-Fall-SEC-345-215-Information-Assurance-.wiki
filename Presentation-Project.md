@@ -2,7 +2,7 @@
 
 ## This week, each group will research some specific regulatory controls and create a presentation.  These will be presented to the group next class (October 31).
 
-## Here are the topic assignments per group:
+***
 
 PCI DSS:
 * Lily P.

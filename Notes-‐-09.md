@@ -6,6 +6,16 @@
 
 ![image](https://github.com/user-attachments/assets/3e61cdf6-5b41-4b9f-8d74-8e005e44cc62)
 
+![image](https://github.com/user-attachments/assets/2dfa5f49-12f8-4c82-8dc2-a90e6604fe7c)
+
+![image](https://github.com/user-attachments/assets/ff6f8339-d458-4914-b304-ec62efc97700)
+
+![image](https://github.com/user-attachments/assets/e7f6cc2a-45de-4c20-9a5f-e60ac9153571)
+
+![image](https://github.com/user-attachments/assets/9434216d-2919-489c-9c12-4f10eb92396a)
+
+![image](https://github.com/user-attachments/assets/178a9bcb-fac5-4539-8a6c-e198ae6ad308)
+
 
 
 ***
@@ -34,5 +44,7 @@
 ## HIPAA 
 
 
+
 ***
 ## NYDFS Cyber Reg
+

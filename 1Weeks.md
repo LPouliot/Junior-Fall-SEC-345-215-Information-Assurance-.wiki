@@ -88,3 +88,11 @@ References:
 [Project:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Presentation-Project)
 
 ***
+
+## Week Nine: Regulatory Controls Presentation
+
+
+
+***
+
+## Week Ten: GDPR Guest Speaker

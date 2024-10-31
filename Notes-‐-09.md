@@ -41,6 +41,7 @@
 
 ![image](https://github.com/user-attachments/assets/27257dca-14cb-4d34-8e12-36dfaa709672)
 
+![image](https://github.com/user-attachments/assets/d7c815e2-76db-4fae-9d2b-8c52df553e5b)
 
 
 ***
@@ -58,7 +59,21 @@
 ***
 ## EU Cyber ACT
 
+![image](https://github.com/user-attachments/assets/4c0d59e4-4aeb-430b-af9c-729e3456d08f)
 
+![image](https://github.com/user-attachments/assets/0bf9f681-1957-4a81-be03-d8cf4db0b861)
+
+![image](https://github.com/user-attachments/assets/36534b7e-0ee7-4e75-b858-930a25384faf)
+
+![image](https://github.com/user-attachments/assets/cd99589b-91b3-4318-a3b3-a8065319cb70)
+
+![image](https://github.com/user-attachments/assets/7e7cd316-c92c-49dc-8efc-7c517e65bfdf)
+
+![image](https://github.com/user-attachments/assets/51a018e2-fa4c-4dd0-8ccd-f87a521a7083)
+
+![image](https://github.com/user-attachments/assets/6dff013b-3e36-4748-a881-5f6ce3548f0d)
+
+![image](https://github.com/user-attachments/assets/9b6e5c54-4c5f-44fb-bfe5-7ca9c59a0520)
 
 ***
 ## HIPAA 

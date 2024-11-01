@@ -93,6 +93,9 @@ References:
 
 [Notes:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Notes-%E2%80%90-09)
 
+References: 
+> [FA24 Class Presentation Slides](https://champlain.instructure.com/courses/2276624/pages/mod-9-fa24-class-presentation-slides?module_item_id=108377197)
+
 ***
 
 ## Week Ten: GDPR Guest Speaker

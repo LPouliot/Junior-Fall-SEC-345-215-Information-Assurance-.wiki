@@ -47,7 +47,21 @@
 ***
 ## GBLA & SOX:
 
-(I did not get all of the slides here)
+![image](https://github.com/user-attachments/assets/cdf65b70-f58d-40fc-8e08-34df77985ac3)
+
+![image](https://github.com/user-attachments/assets/a9f21538-150a-451b-af47-d621941475e1)
+
+![image](https://github.com/user-attachments/assets/1571fab1-a9b4-4014-ad2f-d5faaad58f9c)
+
+![image](https://github.com/user-attachments/assets/c8b94c4a-ba1c-4b26-863b-79f44ecce752)
+
+![image](https://github.com/user-attachments/assets/afcd2ab7-88f7-44d6-8119-12052bcf9815)
+
+![image](https://github.com/user-attachments/assets/729c931c-0b87-42af-87a5-a215361b8507)
+
+![image](https://github.com/user-attachments/assets/bc6adcff-501f-44ad-b7a3-00ee8f119ec4)
+
+
 
 ![image](https://github.com/user-attachments/assets/761f20c7-621e-423a-ae4d-f2332e0707cd)
 

@@ -173,6 +173,8 @@ Still, nothing at a federal level because no one is up there to try and enforce 
 
 ***Capitalism***
 
+Lots of changes now that AI is at play, being integrated into programs as a tool to help 
+
 
 
 

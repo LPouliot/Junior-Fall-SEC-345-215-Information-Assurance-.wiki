@@ -175,7 +175,8 @@ Still, nothing at a federal level because no one is up there to try and enforce 
 
 Lots of changes now that AI is at play, being integrated into programs as a tool to help 
 
-
+VERY basic Google search response on those switches in the banners:
+* Legitimate interest can be used only when obtaining personal data is necessary, and there are no alternative methods to accomplish a specific legitimate goal. Rely on explicit consent for setting non-necessary cookies such as advertising cookies. Using 'legitimate interest' for such cookies is not GDPR compliant
 
 
 

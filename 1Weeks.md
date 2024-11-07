@@ -101,3 +101,13 @@ References:
 ***
 
 ## Week Ten: GDPR Guest Speaker
+
+[Notes:]()
+
+[Class Acivity] None This week 
+
+***
+
+## Week Eleven: 
+
+

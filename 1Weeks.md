@@ -102,7 +102,7 @@ References:
 
 ## Week Ten: GDPR Guest Speaker
 
-[Notes:]()
+[Notes:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Notes-%E2%80%90-10)
 
 [Class Acivity] None This week 
 

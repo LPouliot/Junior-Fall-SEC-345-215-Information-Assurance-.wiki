@@ -98,3 +98,83 @@ Cookies can be used to see what the user was looking at last
 ![image](https://github.com/user-attachments/assets/8e93af6c-d125-41cf-aed7-34bf946e6e09)
 
 Has to ask for consent to use the Cookies 
+
+***
+
+![image](https://github.com/user-attachments/assets/46369ade-50d5-40fe-a403-c077bf0abec1)
+
+Cookie banners are a pretty recent thing, and way more often in the EU than in America
+
+Strictly and Performance cookies are permanently active 
+
+Everything else can be taken off 
+
+Not a lot of people will go through the banner to manually change it off every time 
+
+Different little ads that pop up on websites, rely on cookies as well 
+
+***
+
+![image](https://github.com/user-attachments/assets/10ccb042-7259-40fc-88f5-f54cb907bcb1)
+
+Targeting some advertising, social, performance, unclassified 
+
+***
+
+![image](https://github.com/user-attachments/assets/5c7ec508-4318-4cd5-997e-1c52d55979f1)
+
+Lots and lots of Google analytics 
+
+mostly came from cookies and Google tags
+
+***
+
+![image](https://github.com/user-attachments/assets/228c4056-d70d-49a1-9ad1-fb65b6d972eb)
+
+So many targeting campaigns 
+
+soooooooooooooo  many
+
+Lots of tracking for engagement 
+
+***
+
+![image](https://github.com/user-attachments/assets/284e2a12-1367-4870-a752-08e5f40808ab)
+
+More data analytics, mainly the overview 
+
+We don't have GDPR yet because many of these businesses would lose lots of money because of how much data they get. (Of course) 
+
+We should have better privacy laws but businesses :( 
+
+But marketing is important, especially for smaller business 
+
+(Maybe simply a GDPR version only for large businesses?) 
+
+***
+
+![image](https://github.com/user-attachments/assets/482152a7-864b-45ba-9cd9-c66ac6646fde)
+
+Best to know what cookies and data is being stored and taken and then try and get rid of it!
+
+***
+
+![image](https://github.com/user-attachments/assets/900d7389-477f-48fa-bec5-e8f4c7abeeda)
+ 
+There are some laws that help with health and finance 
+
+CCPA is the closest to GDPR despite some differences 
+
+HIPPA will mostly target health information and **h a v e** to be compliant with HIPPA 
+
+Many are beginning to follow CCPA, or have inspired other states to make their own
+
+Still, nothing at a federal level because no one is up there to try and enforce it, and also businesses will do their best to make sure it doesn't happen (bribery?) 
+
+***Capitalism***
+
+
+
+
+
+

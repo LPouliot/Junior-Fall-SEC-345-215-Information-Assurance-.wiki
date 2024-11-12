@@ -106,6 +106,10 @@ References:
 
 [Class Acivity] None This week 
 
+References: 
+> [Module 10 - Incident Response Planning - Notes] (https://docs.google.com/presentation/d/1LcAKqjdCTvuNPUAhq8P8IdgAgKrV6gpQ4Wul_Q5LiW0/edit#slide=id.g1022cef266a_0_15)
+
+
 ***
 
 ## Week Eleven: 

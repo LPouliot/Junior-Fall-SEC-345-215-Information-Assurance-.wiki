@@ -112,6 +112,6 @@ References:
 
 ***
 
-## Week Eleven: 
+## Week 11 & 12: Incident Response Tabletops
 
 

@@ -40,7 +40,7 @@ Meet with the client and plan-out what they want, a specific point of contact to
 
 Using the planning and procedures as a guide 
 
-
+Document what happened, areas of improvement, what was good, what was bad, high priorities 
 
 
 

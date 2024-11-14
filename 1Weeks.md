@@ -114,4 +114,7 @@ References:
 
 ## Week 11 & 12: Incident Response Tabletops
 
+[Notes:](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Notes-%E2%80%90-11)
+
+[Class Acivity]()
 

@@ -122,3 +122,13 @@ References:
 
 
 ***
+
+## Week 13 & 14 : Thanksgiving Break & Final Project
+
+**FEMA Training Certs!!**
+* Complete over Winter Break!!
+
+[Final Project]()
+
+
+***

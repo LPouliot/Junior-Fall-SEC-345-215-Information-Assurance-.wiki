@@ -16,12 +16,12 @@ You are a cybersecurity analyst for a [fictional organizationLinks to an externa
 
 # Part 1: Written Security Plan (3-5 pages)
 
-Your security plan should cover the following key sections:
+`Your security plan should cover the following key sections:`
 
 
 ## Introduction to the Organization
 
-Briefly describe the organization you are securing (industry, size, relevant regulations, etc.).
+`Briefly describe the organization you are securing (industry, size, relevant regulations, etc.).`
 
 
 ## Risk Assessment Summary

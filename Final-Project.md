@@ -102,6 +102,7 @@ You are a cybersecurity analyst for a [fictional organizationLinks to an externa
 1. Risk Assessment: A risk register for the high-level risk assessment you conducted to develop your plan.
 1. Annual Cybersecurity Budget Breakdown
 1. Recorded Presentation: Upload a video recording or link to the recording (10-15 minutes).
+1. **FIVE MINUTES IF YOU ARE WORKING BY YOURSELF**
 
 
 ## Evaluation Criteria:

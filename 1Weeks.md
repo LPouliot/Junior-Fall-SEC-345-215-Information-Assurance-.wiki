@@ -128,7 +128,7 @@ References:
 **FEMA Training Certs!!**
 * Complete over Winter Break!!
 
-[Final Project]()
+[Final Project](https://github.com/LPouliot/Junior-Fall-SEC-345-215-Information-Assurance-/wiki/Final-Project)
 
 
 ***
